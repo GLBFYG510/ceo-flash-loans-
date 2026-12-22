@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: ceo-flash-loans-api
+    runtime: docker
+    plan: starter
+    healthCheckPath: /health
+    envVars:
+      - key: LIVE_TRADING_ENABLED
+        value: "false"
+      - key: NODE_ENV
+        value: production
